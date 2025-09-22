@@ -1,0 +1,869 @@
+  * {
+    margin: 0;
+    padding: 0;
+}
+.body img  {
+    width: 100%;
+    height: 650px;
+    position: relative;
+    top: 50px;
+    filter: brightness(40%);
+}
+.body {
+    width: 100%;
+    height: 1000px;
+    background-color: white;
+}
+body {
+  overflow-x: hidden;
+}
+.container {
+    width: 100%;
+    height: 70px;
+    background-color: #191919;
+    position: relative;
+    bottom: 660px;
+
+    
+}
+.widh li {
+    display: inline-block;
+    font-size: 20px;
+    padding: 20px;
+}
+.div h2 {
+    color: #ffff;
+    font-size: 30px;
+    font-family:"Raleway", sans-serif;
+    position: relative;
+    top: 21px;
+    left: 100px;
+}
+.div li {
+    display: inline-block;
+    padding: 15px 20px; 
+    position: relative;
+    bottom: 18px;
+    right: 30px;
+}
+.div .act:active {
+    background-color: red;
+}
+li a {
+    text-decoration: none;
+    color: #FFFF;
+    position: relative;
+    left: 760px;
+
+    font: 16px "Poppins",sans-serif;
+}
+.div a:hover {
+    width: 30px;
+    height: 100px;
+    background-color: red;
+}
+.home h2 {
+    color: #FFFFFF;
+    font: 48px "Raleway",sans-serif;
+    position: relative;
+    top: 160px;
+    left: 100px;
+}
+.home p {
+    color: #FFFFFF;
+    font: 24px "Open Sans",sans-serif;
+    margin: 10px 0px 0px;
+    position: relative;
+    top: 160px;
+    left: 95px;
+}
+.home a {
+    color: #FFFFFF;
+    font: 15px "Open Sans";
+    margin: 30px 0px 0px;
+    padding: 8px 30px;
+    text-decoration: none;
+}
+.gets {
+    width: 200px;
+    height: 100px;
+    border: 1px solid #FFFFFF;
+    position: relative;
+    top: 200px;
+    left: 100px;
+}
+.keyin h2 {
+    color: #191919;
+    font: 32px "Raleway",sans-serif;
+    margin: 0px 0px 20px;
+    position: relative;
+    left: 700px;
+    top: 620px;
+}
+.keyin p {
+    color: #444444;
+    font: "Open Sans",sans-serif;
+    position: relative;
+    top: 620px;
+    left: 500px;
+}
+.ema {
+    text-decoration: none;
+    background-color: #242424;
+    height: 50px;
+}
+.ema a {
+    font-size: 14px;
+    font-family: "Raleway", sans-serif;
+    color: white;
+    text-decoration: none;
+    position: relative;
+    left: 70px;
+    top: 12px;
+}
+.ema a:hover {
+    text-decoration: underline;
+}
+.ema .teln {
+    font-size: 14px;
+    color: white;
+    font-family: "Raleway", sans-serif;
+    position: relative;
+    left: 80px;
+    top: 13px;
+}
+.abzasikki h2 {
+    font-family: "Raleway", sans-serif;
+    font-size: 32px;
+    margin-left: 100px;
+    position: relative;
+    top: 250px;
+    color: black;
+}
+.pibek {
+    position: relative;
+    top: 260px;
+    left: 100px;
+    font-size: 16px;
+}
+.ikkinchi #ikki {
+    vertical-align: middle;
+    width: 600px;
+    height: auto;
+    position: relative;
+    top: 700px;
+    left: 800px;
+}
+.bir {
+    font-size: 17px;
+    position: relative;
+    left: 150px;
+    top: 300px;
+}
+.ikkin {
+    font-size: 17px;
+    position: relative;
+    top: 310px;
+    left: 150px;
+}
+.uch {
+    font-size: 17px;
+    position: relative;
+    top: 320px;
+    left: 150px;
+}
+#knopka {
+    width: 130px;
+    height: 30px;
+    background-color: #cc1616;
+    padding: 12px 30px;
+    position: relative;
+    top: 350px;
+    left: 150px;
+}
+.knopka h3 {
+    color: white;
+    font: "Raleway", sans-serif;
+
+}
+.torbur {
+    width: 1350px;
+    height: 440px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    position: relative;
+    left: 48px;
+    top: 800px;
+}
+.tbir {
+    width: 450px;
+    height: 219px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+.tbir h3 {
+    font-weight: normal;
+    font-family: "Raleway", sans-serif;
+    font-size: 24px;
+    color: red;
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+.tbir h2 {
+    font-family: "Raleway", sans-serif;
+    color: #444444;
+    font-weight: 600;
+    position: relative;
+    top: 70px;
+    left: 50px;
+}
+.tbir p {
+    font-family: "Raleway", sans-serif;
+    color: transparent 40%;
+    font-size: 15px;
+    color: #444444;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.tik {
+    width: 450px;
+    height: 218px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    position: relative;
+    left: 450px;
+    top: -220px;
+}
+.tik h3 {
+    font-weight: normal;
+    font-family: "Raleway", sans-serif;
+    font-size: 24px;
+    color: red;
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+.tik h2 {
+    font-family: "Raleway", sans-serif;
+    color: #444444;
+    font-weight: 600;
+    position: relative;
+    top: 70px;
+    left: 50px;
+}
+.tik p {
+    font-family: "Raleway", sans-serif;
+    color: transparent 40%;
+    font-size: 15px;
+    color: #444444;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.tuch {
+    width: 449px;
+    height: 218px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    position: relative;
+    left: 900px;
+    top: -440px;
+}
+.tuch h3 {
+    font-weight: normal;
+    font-family: "Raleway", sans-serif;
+    font-size: 24px;
+    color: red;
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+.tuch h2 {
+    font-family: "Raleway", sans-serif;
+    color: #444444;
+    font-weight: 600;
+    position: relative;
+    top: 70px;
+    left: 50px;
+}
+.tuch p {
+    font-family: "Raleway", sans-serif;
+    color: transparent 40%;
+    font-size: 15px;
+    color: #444444;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.ttor {
+    width: 450px;
+    height: 220px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    position: relative;
+    top: -441px;
+}
+.ttor h3 {
+    font-weight: normal;
+    font-family: "Raleway", sans-serif;
+    font-size: 24px;
+    color: red;
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+.ttor h2 {
+    font-family: "Raleway", sans-serif;
+    color: #444444;
+    font-weight: 600;
+    position: relative;
+    top: 70px;
+    left: 50px;
+}
+.ttor p {
+    font-family: "Raleway", sans-serif;
+    color: transparent 40%;
+    font-size: 15px;
+    color: #444444;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.tbesh {
+    width: 450px;
+    height: 220px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    position: relative;
+    left: 451px;
+    top: -663px;
+}
+.tbesh h3 {
+    font-weight: normal;
+    font-family: "Raleway", sans-serif;
+    font-size: 24px;
+    color: red;
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+.tbesh h2 {
+    font-family: "Raleway", sans-serif;
+    color: #444444;
+    font-weight: 600;
+    position: relative;
+    top: 70px;
+    left: 50px;
+}
+.tbesh p {
+    font-family: "Raleway", sans-serif;
+    color: transparent 40%;
+    font-size: 15px;
+    color: #444444;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.tolti {
+    width: 447px;
+    height: 219px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    position: relative;
+    left: 901px;
+    top: -884px;
+}
+.tolti h3 {
+    font-weight: normal;
+    font-family: "Raleway", sans-serif;
+    font-size: 24px;
+    color: red;
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+.tolti h2 {
+    font-family: "Raleway", sans-serif;
+    color: #444444;
+    font-weight: 600;
+    position: relative;
+    top: 70px;
+    left: 50px;
+}
+.tolti p {
+    font-family: "Raleway", sans-serif;
+    color: transparent 40%;
+    font-size: 15px;
+    color: #444444;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.keyin h2 {
+    color: #191919;
+    font-family:  "Raleway",sans-serif;
+    margin: 0px 0px 20px;
+    position: relative;
+    left: 650px;
+    top: 620px;
+}
+.keyin p {
+    color: #444444;
+    font: "Open Sans",sans-serif;
+    position: relative;
+    top: 620px;
+    left: 455px;
+}
+.keyinm h2 {
+    color: #191919;
+    font-family:  "Raleway",sans-serif;
+    margin: 0px 0px 20px;
+    
+    position: relative;
+    font-size: 31px;
+    left: 590px;
+    top: -800px;
+}
+.keyinm p {
+    color: #444444;
+    font: "Open Sans",sans-serif;
+    position: relative;
+    top: -800px;
+    left: 405px;
+}
+.qizil {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 410px;
+    height: 330px;
+    background-color: transparent;
+    position: relative;
+    top: -700px;
+    left: 15px;
+}
+.qizil .qizilcha {
+    text-decoration: none;
+    color: black;
+}
+.qizil:hover {
+    color: white;
+    background-color: #cc1616;
+}
+.qizil .qizilcha:hover {
+    color: white;
+}
+.qizil .qizilh3 {
+    position: relative;
+    top: 120px;
+    left: 122px;
+    font-weight: var;
+    font-size: 23px;
+    font-family: "Raleway", sans-serif;
+}
+.qizil p {
+    position: relative; 
+    color: grey;
+    top: 150px;
+    font-size: 17px;
+    margin-left: 40px;
+    margin-right: 40px;
+    text-indent: -10px;
+}
+.uchq {
+    position: relative;
+    left: 40px;
+}
+.qizilik {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 410px;
+    height: 330px;
+    background-color: transparent;
+    position: relative;
+    top: -1031px;
+    left: 450px;
+}
+.qizilik .qizilchaik {
+    text-decoration: none;
+    color: black;
+}
+.qizilik:hover {
+    color: white;
+    background-color: #cc1616;
+}
+.qizilik .qizilh3ik {
+    position: relative;
+    top: 120px;
+    left: 105px;
+    font-weight: var;
+    font-size: 24px;
+    font-family: "Raleway", sans-serif;
+}
+.qizilik p {
+    position: relative; 
+    color: grey;
+    top: 150px;
+    font-size: 15px;
+    margin-left: 40px;
+    margin-right: 40px;
+    text-indent: -10px;
+    font-weight: normal;
+}
+.uchq_2 {
+    position: relative;
+    left: 140px;
+}
+.qiziluch {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 410px;
+    height: 330px;
+    background-color: transparent;
+    position: relative;
+    top: -1362px;
+    left: 880px;
+}
+.qiziluch .qizilchauch {
+    text-decoration: none;
+    color: black;
+}
+.qiziluch:hover {
+    color: white;
+    background-color: #cc1616;
+}
+.qiziluch .qizilh3uch {
+    position: relative;
+    top: 120px;
+    left: 130px;
+    font-weight: var;
+    font-size: 24px;
+    font-family: "Raleway", sans-serif;
+}
+.qiziluch p {
+    position: relative; 
+    color: grey;
+    top: 150px;
+    font-size: 15px;
+    margin-left: 40px;
+    margin-right: 40px;
+    text-indent: 20px;
+    font-weight: normal;
+}
+.uchq_3 {
+    position: relative;
+    left: 80px;
+}
+.qiziltor {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 410px;
+    height: 330px;
+    background-color: transparent;
+    position: relative;
+    top: -1337px;
+    left: 15px;
+}
+.qiziltor .qizilchator {
+    text-decoration: none;
+    color: black;
+}
+.qiziltor:hover {
+    color: white;
+    background-color: #cc1616;
+}
+.qiziltor .qizilh3tor {
+    position: relative;
+    top: 120px;
+    left: 85px;
+    font-weight: var;
+    font-size: 24px;
+    font-family: "Raleway", sans-serif;
+}
+.qiziltor p {
+    position: relative; 
+    color: grey;
+    top: 150px;
+    font-size: 15px;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-indent: -10px;
+    font-weight: normal;
+}
+.uchq_4 {
+    position: relative;
+    left: 130px;
+}
+.qizilbesh {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 410px;
+    height: 330px;
+    background-color: transparent;
+    position: relative;
+    top: -1671px;
+    left: 450px;
+}
+.qizilbesh .qizilchabesh {
+    text-decoration: none;
+    color: black;
+}
+.qizilbesh:hover {
+    color: white;
+    background-color: #cc1616;
+}
+.qizilbesh .qizilh3besh {
+    position: relative;
+    top: 120px;
+    left: 110px;
+    font-weight: var;
+    font-size: 24px;
+    font-family: "Raleway", sans-serif;
+}
+.qizilbesh p {
+    position: relative; 
+    color: grey;
+    top: 150px;
+    font-size: 15px;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-indent: -10px;
+    font-weight: normal;
+}
+.uchq_5 {
+    position: relative;
+    left: 145px;
+}
+.qizilol {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 410px;
+    height: 330px;
+    background-color: transparent;
+    position: relative;
+    top: -2002px;
+    left: 881px;
+}
+.qizilol .qizilchaol {
+    text-decoration: none;
+    color: black;
+}
+.qizilol:hover {
+    color: white;
+    background-color: #cc1616;
+}
+.qizilol .qizilh3ol {
+    position: relative;
+    top: 120px;
+    left: 105px;
+    font-weight: var;
+    font-size: 24px;
+    font-family: "Raleway", sans-serif;
+}
+.qizilol p {
+    position: relative; 
+    color: grey;
+    top: 150px;
+    font-size: 15px;
+    margin-left: 45px;
+    margin-right: 60px;
+    text-indent: 25px;
+    font-weight: normal;
+}
+.uchq_6 {
+    position: relative;
+    left: 65px;
+}
+
+.rasmchaa {
+    cursor: auto;
+    width: 100%;
+    height: 400px;
+    margin-top: 1800px;
+}
+.rasmchaa h5 {
+    cursor: auto;
+    color: red;
+    position: relative;
+}
+.yanff {
+    color: red;
+    position: relative;
+    top: -100px;
+    text-decoration: none;
+}
+.rasmichi p {
+    color: white;
+    position: relative;
+    font-size: 17px;
+    bottom: 110px;
+    margin-left: 200px;
+    margin-right: 200px;
+    font-weight: 400px;
+    font-family: "Raleway", sans-serif;
+
+}
+.rasmichi .ikkinchiqator {
+    position: relative;
+    left: 230px;
+}
+.image {
+    width: 100%;
+    height: 450px;
+    line-height: 200px;
+    background-image: url(cta-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    top: 200px;
+    filter: brightness(40%);
+}
+.rasmichi h2 {
+    color: white;
+    font-size: 29px;
+    font-family: "Raleway", sans-serif;
+    position: relative;
+    left: 610px;
+    top: -100px;
+}
+.callto {
+    color: white;
+    width: 200px;
+    height: 100px;
+    font-size: 20px;
+    padding: 10px;
+    padding-right: 40px;
+    padding-left: 40px;
+    border: 1px solid #FFFFFF;
+    border-radius: 5px;
+    position: relative;
+    top: -10px;
+    left: 605px;
+    text-decoration: none;
+    background: transparent;
+}
+.portfoli {
+    color: black;
+    font-family: "Raleway", sans-serif;
+    position: relative;
+    font-size: 20px;
+    top: 320px;
+    left: 620px;
+}
+.port {
+    position: relative;
+    left: -250px;
+    top: 20px;
+    color: grey;
+    font-size: 18px;
+}
+.abcd {
+    position: relative;
+    top: 3000px;
+}
+.class li{
+    display: inline-block;
+    position: relative;
+    top: 200px;
+    color: black;
+    border: 1px solid green;
+}
+.rasmchalar .bircha {
+    width: 420px;
+    height: auto;
+    position: relative;
+    top: 450px;
+    left: 50px;
+}
+.rasmchalar .ikkicha {
+    width: 420px;
+    position: relative;
+    top: 310px;
+    left: 70px;
+}
+.rasmchalar .ucha {
+    width: 420px;
+    position: relative;
+    top: 265px;
+    left: 90px;
+}
+.rasmchalar .tora {
+    width: 420px;
+    position: relative;
+    top: -60px;
+    left: 940px;
+}
+.rasmchalar .besha {
+    width: 420px;
+    position: relative;
+    top: 330px;
+    left: 71px;
+}
+.rasmchalar .olta {
+    width: 420px;
+    position: relative;
+    top: 470px;
+    left: -798px;
+}
+.rasmchalar .yetti {
+    width: 420px;
+    position: relative;
+    top: -40px;
+    left: 940px;
+}
+.rasmchalar .sak {
+    width: 420px;
+    position: relative;
+    top: 270px;
+    left: 518px;
+}
+.rasmchalar .toq {
+    width: 420px;
+    position: relative;
+    top: 355px;
+    left: -352px;
+}
+.portfoli_2 {
+    color: black;
+    font-family: "Raleway", sans-serif;
+    position: relative;
+    font-size: 20px;
+    top: 500px;
+    left: 620px;
+}
+.narx {
+    width: 430px;
+    box-shadow: 0 3px 20px -2px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: 650px;
+    height: 550px;
+    left: 70px;
+}
+.narx .narxx h2 {
+    font-family: "Raleway", sans-serif;
+    position: relative;
+    top: 60px;
+    font-size: 20px;
+    left: 40px;
+}
+.narx_2{
+    width: 430px;
+    background-color: #cc1616;
+    position: relative;
+    top: 80px;
+    height: 600px;
+    left: 500px;
+}
+.narx_2 .narxx_2 h2 {
+    font-family: "Raleway", sans-serif;
+    color: white;
+    position: relative;
+    top: 60px;
+    font-size: 20px;
+    left: 40px;
+}
+.narx_3{
+    width: 430px;
+    box-shadow: 0 3px 20px -2px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: -500px;
+    height: 550px;
+    left: 930px;
+}
+.narx_3 .narxx_3 h2 {
+    color: black;
+    font-family: "Raleway", sans-serif;
+    position: relative;
+    top: 60px;
+    font-size: 20px;
+    left: 40px;
+}
